@@ -14,7 +14,7 @@ Built a computational neuroimaging pipeline analyzing resting-state fMRI data (A
 Python, NiBabel, Nilearn, SciPy, Scikit-learn, NeuroComBat, AAL3 Atlas
 
 🔗 Repository:  
-https://github.com/YOUR_USERNAME/REACT-ASD-Neurotransmitter-Connectivity
+https://github.com/nersiyavensij2004-ui/REACT-ASD-Neurotransmitter-Connectivity
 
 ---
 
@@ -26,7 +26,7 @@ Developed and validated machine learning models to predict heart attack risk fro
 Python, Scikit-learn, Pandas, NumPy, Matplotlib
 
 🔗 Repository:  
-https://github.com/YOUR_USERNAME/Heart-Attack-Prediction
+https://github.com/nersiyavensij2004-ui/Heart-Attack-Prediction
 
 ---
 
@@ -38,7 +38,7 @@ Built an end-to-end machine learning pipeline to detect fraudulent auto insuranc
 Python, Pandas, NumPy, Scikit-learn, LightGBM, XGBoost, SHAP, Matplotlib, Seaborn
 
  Repository:  
-https://github.com/YOUR_USERNAME/Insurance-Claim-Fraud-Detection
+https://github.com/nersiyavensij2004-ui/Insurance-Claim-Fraud-Detection
 
 ---
 
